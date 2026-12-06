@@ -1,4 +1,4 @@
-# SecureBank - Database Management Systems Project (BCSE302L)
+# SecureBank - Database Management Systems Project 
 
 A complete web application demonstrating core database concepts including JOIN operations, ACID transactions, stored procedures, indexing, and triggers.
 
