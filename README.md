@@ -251,7 +251,7 @@ dbms_project/
 
 ## License
 
-This project is created for educational purposes (BCSE302L course).
+This project is created for educational purposes .
 
 ## Author
 
